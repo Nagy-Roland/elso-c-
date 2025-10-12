@@ -23,8 +23,8 @@ public class Person
 
     public class PhoneNumber
     {
-        public string Type { get; set; }
-        public string Number { get; set; }
+        public string type { get; set; }
+        public string number { get; set; }
     }
 
     class Program
@@ -33,25 +33,25 @@ public class Person
         {
             var newPerson = new Person
             {
-                firstName = "Alice",
-                lastName = "Johnson",
+                firstName = "Cserepes",
+                lastName = "Alfred",
                 age = 29,
-                email = "alice.johnson@example.com",
+                email = "cserepesalfi@gmail.com",
                 isMarried = false,
 
                 address = new Address
                 {
-                    street = "123 Maple Street",
-                    city = "Springfield",
-                    state = "IL",
-                    postalCode = "62704"
+                    street = "123 Komenyes Utca",
+                    city = "Marosvasarhely",
+                    state = "MS",
+                    postalCode = "627041"
                 },
 
                 phoneNumbers = new List<PhoneNumber>
                 {
-                    new PhoneNumber { Type = "Mobile", Number = "+1-555-123-4567" },
+                    new PhoneNumber { type = "Mobile", number = "+1-555-123-4567" },
 
-                    new PhoneNumber { Type = "Home", Number = "+1-555-987-6543" }
+                    new PhoneNumber { type = "Home", number = "+1-555-987-6543" }
                 }
             };
             Console.WriteLine($"Name: {newPerson.firstName} {newPerson.lastName}");
@@ -63,7 +63,7 @@ public class Person
             Console.WriteLine("Phone Numbers:");
             foreach (var phone in newPerson.phoneNumbers)
             {
-                Console.WriteLine($" - {phone.Type}: {phone.Number}");
+                Console.WriteLine($" - {phone.type}: {phone.number}");
             }
             Console.WriteLine($"Employees:{newPerson.firstName}");
         }
